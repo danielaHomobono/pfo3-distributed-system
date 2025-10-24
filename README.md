@@ -4,6 +4,13 @@ Este repositorio contiene mi entrega correspondiente al trabajo PFO 3.
 Aquí incluyo la implementación en Python del servidor y cliente, el test de humo
 y el diagrama de arquitectura.
 
+Clonar el repositorio
+
+```powershell
+git clone https://github.com/danielaHomobono/pfo3-distributed-system.git
+cd pfo3-distributed-system
+```
+
 Contenido
 
 - `server.py` — servidor TCP que recibe tareas en formato JSON y las reparte a un
